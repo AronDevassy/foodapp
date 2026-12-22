@@ -160,6 +160,8 @@ h1{
     align-items: center;
     margin-bottom: 1%;
     margin-top: 20px;
+    border-radius: 20px;
+    border: 2px solid rgb(78, 18, 2);
     font-family:"Lilita One", sans-serif;
     font-style: normal;
     color: white;
