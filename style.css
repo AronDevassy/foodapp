@@ -109,6 +109,7 @@ filter: invert(100%);
     border: 2px solid rgb(78, 18, 2);
     border-radius: 30px;
     margin-bottom: 5px;
+    object-fit: cover;
 
     
 }
