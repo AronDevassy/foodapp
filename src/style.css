@@ -1,0 +1,81 @@
+
+body{
+    background-color: beige;
+}
+.Appbar{
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+
+.logo{
+    width: 75px;
+}
+
+header{
+     background-color: rgb(255, 214, 133);
+    
+    margin-bottom: 20px;
+    border: 2px solid #333;   
+    border-radius: 15px; 
+}
+.navbtn{
+    font-family:"Lilita One", sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    border-color: rgb(78, 18, 2);
+    border-radius: 10px;
+    background: rgb(255, 183, 0);
+    color: #ffffff;
+    transition: background-color 0.2s ease;
+    font-size: 30px;
+    cursor: pointer;
+
+}
+.navbtn:hover{
+    background: rgb(233, 169, 8);
+    color: azure;
+    
+}
+.sidebuttons{
+    display: flex;
+    padding-right: 10px;
+    gap: 10px;
+    
+}
+#Cart img{
+filter: invert(100%);
+}
+.banner{
+    max-width: 90%;
+    display: block;
+    background-color: beige;
+    object-fit: cover; 
+    border-radius: 35px;
+    align-self: center;
+    padding: 10px;
+    border: 2px solid rgb(78, 18, 2);
+    margin: 0 auto;
+}
+
+#hamburger{
+    display: none;
+    font-size: 21px;
+}
+@media (max-width: 768px) {
+    nav {
+        display: none;
+        
+    }
+
+    #Login {
+        display: none;
+       
+    }
+
+    #hamburger {
+        display: block;
+        
+    }
+    
+}
