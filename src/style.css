@@ -6,6 +6,7 @@ body{
 display: flex;
 justify-content: space-between;
 align-items: center;
+ -webkit-text-stroke: 0.5px black;
 }
 
 .logo{
@@ -77,5 +78,92 @@ filter: invert(100%);
         display: block;
         
     }
+}
+.picks{
+    margin-left: 25px;
+    margin-right: 25px;
+    border: 2px solid rgb(78, 18, 2);
+    padding: 10px;
+    border-radius: 35px;
+    background-color: whitesmoke;
+    align-items: center;
+    display: grid;
+
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+
+}
+.fooditem{
+    display: block;
+    background-color: white;
+    padding:5px;
+    border: 2px solid rgb(78, 18, 2);
+    border-radius: 35px;
+    width: 205px;
+    margin:2%;
+
+}
+.fooditem img{
     
+    width:  200px;
+    height: 150px;
+    border: 2px solid rgb(78, 18, 2);
+    border-radius: 30px;
+    margin-bottom: 5px;
+
+    
+}
+.foodname{
+    font-family:"Lilita One", sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    padding-left: 10px;
+    font-size: 24px;
+    margin-bottom: 4px;
+    margin-top: 0px;
+}
+.food_disc{
+    font-family: "Patrick Hand", cursive;
+    font-style: thin;
+    font-weight: 400;
+    padding-left: 10px;
+    margin-top: 0px;
+    width: 200px;
+}
+.addbtn{
+    display: flex;
+    font-family:"Lilita One", sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    border-color: rgb(78, 18, 2);
+    border-radius: 10px;
+    background: rgb(255, 183, 0);
+    color: #ffffff;
+    transition: background-color 0.2s ease;
+    font-size: 25px;
+    cursor: pointer;
+    justify-content: center;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    margin-left: 10px;
+}
+span{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 3px;
+}
+.addbtn:hover{
+     background-color: rgb(233, 170, 9);
+}
+h1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 1%;
+    margin-top: 10%;
+    font-family:"Lilita One", sans-serif;
+    font-style: normal;
+    color: white;
+    -webkit-text-stroke: 0.5px black;
+    background-color: rgb(255, 183, 0);
 }
